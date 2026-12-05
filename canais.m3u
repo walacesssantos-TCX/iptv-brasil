@@ -5,9 +5,6 @@
 #EXTINF:-1 tvg-id="Globorj.br" timeshift="7" tvg-name="Globo RJ HD" tvg-logo="http://149.102.252.201/static/logos/canais/globo.png" group-title="Canais | Globos Sudeste" source-key="globo-rj-hd" container-extension="m3u8" source-format="hls" public-playback="true" content-type="stream",Globo RJ HD
 https://wcs-tv.walacesssantos.chatgpt.site/stream/2008264542.m3u8
 
-#EXTINF:-1 source-url="https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8" tvg-id="SBTNacional.br" tvg-name="SBT" group-title="Abertos Brasil",SBT
-https://wcs-tv.walacesssantos.chatgpt.site/stream/1214683075.m3u8
-
 #EXTINF:-1 source-url="https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8" tvg-id="Record.br" tvg-name="Record" group-title="Abertos Brasil",Record
 https://wcs-tv.walacesssantos.chatgpt.site/stream/1843789765.m3u8
 
@@ -35,21 +32,8 @@ https://wcs-tv.walacesssantos.chatgpt.site/stream/1602411811.m3u8
 #EXTINF:-1 source-url="https://cc-gilgbjhgo02wm.akamaized.net/Caze_TV.m3u8" delivery-mode="direct" direct-hd-url="https://cc-gilgbjhgo02wm.akamaized.net/1080p-vtt/index.m3u8" tvg-id="CazeTV.br" tvg-name="CazéTV" group-title="Esportes",CazéTV
 https://wcs-tv.walacesssantos.chatgpt.site/stream/970237786.m3u8
 
-
-#EXTINF:-1 tvg-id="Arte1.br@SD",Arte 1 (720p)
-http://170.83.16.50/ARTE_1/index.m3u8
-
-#EXTINF:-1 tvg-id="AXN.br@SD",AXN (720p)
-http://170.83.16.50/AXN/index.m3u8
-
-#EXTINF:-1 tvg-id="BandSports.br@SD",Band Sports (720p)
-http://170.83.16.50/BAND_SPORTS/index.m3u8
-
 #EXTINF:-1 tvg-id="CatveMasterTV.br@SD",Catve Master TV (720p) [Not 24/7]
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-
-#EXTINF:-1 tvg-id="CNNBrasil.br@SD",CNN Brasil (1080p)
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
 
 #EXTINF:-1 tvg-id="ComedyCentralBrasil.br@SD",Comedy Central Brasil (480p)
 https://stmv2.srvif.com/gafeab/gafeab/playlist.m3u8
@@ -59,12 +43,6 @@ http://186.219.52.187/zoomoo/index.m3u8
 
 #EXTINF:-1 tvg-id="ElementalChannel.br@SD",Elemental Channel
 https://stmv1.samcast.com.br/ricardo2194/ricardo2194/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ESPN3.br@SD",ESPN 3 (720p)
-http://181.78.197.59:8000/play/a081/index.m3u8
-
-#EXTINF:-1 tvg-id="ESPN4.br@SD",ESPN 4 (1080p)
-http://181.78.197.59:8000/play/a07n/index.m3u8
 
 #EXTINF:-1 tvg-id="",ge Fast (1080p)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fast.m3u8
@@ -78,19 +56,8 @@ http://79.127.238.228:14455
 #EXTINF:-1 tvg-id="GloboplayNovelas.br@SD",Globoplay Novelas (1080p)
 http://79.127.238.228:14455/VIVA.ts
 
-#EXTINF:-1 tvg-id="History.br@SD",History (720p)
-http://170.83.16.50/HISTORY/index.m3u8
-
-#EXTINF:-1 tvg-id="Nickelodeon.br@SD",Nickelodeon (480p)
-
-#EXTINF:-1 tvg-id="NickOnline.br@HD",NickOnline HD (720p)
-https://x1colegal.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-id="RBATV.br@SD",RBATV (720p)
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-
-#EXTINF:-1 tvg-id="RedeCNTRiodeJaneiro.br@SD",Rede CNT Rio de Janeiro (720p)
-http://186.219.52.187/cnt/index.m3u8
 
 #EXTINF:-1 tvg-id="SBTNacional.br@SD",SBT Nacional (1080p)
 https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
@@ -98,31 +65,9 @@ https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u
 #EXTINF:-1 tvg-id="SBTNacional.br@SD",SBT Nacional (1080p)
 https://sbt.cdnsimba.com.br/bpk-tv/SBTrj/default/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyChannel.br@SD",Sony Channel (720p)
-http://170.83.16.50/SONY_CHANNEL/index.m3u8
 
-#EXTINF:-1 tvg-id="SonyMovies.br@SD",Sony Movies (720p)
-http://170.83.16.50/SONY_MOVIES/index.m3u8
 
-#EXTINF:-1 tvg-id="TelecineAction.br@SD",Telecine Action (1080p)
-http://46.151.196.223:14326
 
-#EXTINF:-1 tvg-id="TelecineCult.br@SD",Telecine Cult
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/64/index.m3u8
-
-#EXTINF:-1 tvg-id="TelecineFun.br@SD",Telecine Fun
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/63/index.m3u8
-
-#EXTINF:-1 tvg-id="TelecinePremium.br@SD",Telecine Premium
-
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://45.185.15.154:9080/stream/28/index.m3u8
-
-#EXTINF:-1 tvg-id="TelecineTouch.br@SD",Telecine Touch
 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://45.185.15.154:9080/stream/29/index.m3u8
