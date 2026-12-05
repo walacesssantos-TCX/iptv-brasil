@@ -35,6 +35,7 @@ https://wcs-tv.walacesssantos.chatgpt.site/stream/1602411811.m3u8
 #EXTINF:-1 source-url="https://cc-gilgbjhgo02wm.akamaized.net/Caze_TV.m3u8" delivery-mode="direct" direct-hd-url="https://cc-gilgbjhgo02wm.akamaized.net/1080p-vtt/index.m3u8" tvg-id="CazeTV.br" tvg-name="CazéTV" group-title="Esportes",CazéTV
 https://wcs-tv.walacesssantos.chatgpt.site/stream/970237786.m3u8
 
+
 #EXTINF:-1 tvg-id="Arte1.br@SD",Arte 1 (720p)
 http://170.83.16.50/ARTE_1/index.m3u8
 
